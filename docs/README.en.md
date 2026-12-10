@@ -1,5 +1,10 @@
 # r0re User Guide
 
+> [!CAUTION]
+> **Read the [Legal Disclaimer & Usage Compliance Notice (Chinese)](../README.md#法律免责声明--使用合规须知) before use.**
+>
+> This tool is intended for lawful software reverse engineering, technical learning, academic research, and CTF competitions. Users must ensure that analysis materials are lawfully obtained and that they have the necessary authorization or another lawful basis for the analysis. Infringement and other unlawful misuse are strictly prohibited.
+
 `r0re` is a local orchestration tool for Android reverse engineering and CTF analysis. It provides a Web UI for project state and a dispatcher that starts Docker workers powered by Kimi Code.
 
 ## Project Lineage
